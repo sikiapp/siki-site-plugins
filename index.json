@@ -20,6 +20,14 @@
           "url": "https://github.com/sikiapp/siki-site-machi/releases/download/v1.0.0/machi-1.0.0.siki-site.zip",
           "sha256": "f6ce82bd1167784aa2a34f42f7d0a0fa53bbde411572f4f94b1ed8d362a5a64f",
           "published": "2026-12-16"
+        },
+        {
+          "version": "1.1.0",
+          "apiVersion": 1,
+          "apiLevel": 2,
+          "url": "https://github.com/sikiapp/siki-site-machi/releases/download/v1.1.0/machi-1.1.0.siki-site.zip",
+          "sha256": "d29057febc384f0c47986870767c61355d14f86ab723c5db6b3599e0bcd38b09",
+          "published": "2026-12-20"
         }
       ]
     },
@@ -71,6 +79,14 @@
           "url": "https://github.com/sikiapp/siki-site-2chan/releases/download/v1.0.0/2chan-1.0.0.siki-site.zip",
           "sha256": "57ce239181b87e389b5d78bbd6b65a74cc1169a36a51ed07ea87ed1d35404ed8",
           "published": "2026-12-17"
+        },
+        {
+          "version": "1.1.0",
+          "apiVersion": 1,
+          "apiLevel": 2,
+          "url": "https://github.com/sikiapp/siki-site-2chan/releases/download/v1.1.0/2chan-1.1.0.siki-site.zip",
+          "sha256": "f29a51e143d89fd7d08f00f196c606b075e883ac06ef619cddbffba69319618b",
+          "published": "2026-12-20"
         }
       ]
     },
@@ -94,6 +110,14 @@
           "url": "https://github.com/sikiapp/siki-site-open2ch/releases/download/v1.0.0/open2ch-1.0.0.siki-site.zip",
           "sha256": "2e32b2a20fe0de00c1d4038b0a5f70fbb833a5b3665f7010c169bb7b7c53397d",
           "published": "2026-12-17"
+        },
+        {
+          "version": "1.1.0",
+          "apiVersion": 1,
+          "apiLevel": 2,
+          "url": "https://github.com/sikiapp/siki-site-open2ch/releases/download/v1.1.0/open2ch-1.1.0.siki-site.zip",
+          "sha256": "38beb7bb568ad3e4dcec20b08c853b27337423b8af5a98c20dcf493326e7c6d0",
+          "published": "2026-12-20"
         }
       ]
     },
@@ -149,6 +173,14 @@
           "url": "https://github.com/sikiapp/siki-site-girlschannel/releases/download/v1.0.0/girlschannel-1.0.0.siki-site.zip",
           "sha256": "3c3ebb5f39989009f36a393c8cd4c4db3cb2d7e948ced2924786d3a78cb03e12",
           "published": "2026-12-13"
+        },
+        {
+          "version": "1.1.0",
+          "apiVersion": 1,
+          "apiLevel": 2,
+          "url": "https://github.com/sikiapp/siki-site-girlschannel/releases/download/v1.1.0/girlschannel-1.1.0.siki-site.zip",
+          "sha256": "83f08bdb804f04a01d7ea53b28737fd6ddda910c5938001596f0d12dd14fa6d8",
+          "published": "2026-12-20"
         }
       ]
     },
@@ -195,6 +227,14 @@
           "url": "https://github.com/sikiapp/siki-site-eddi/releases/download/v1.0.0/eddi-1.0.0.siki-site.zip",
           "sha256": "5cd14ec2fb26c12cd59f1de7e881bcc30dba76ef547c66a1a43c4f426aa432ee",
           "published": "2026-12-17"
+        },
+        {
+          "version": "1.1.0",
+          "apiVersion": 1,
+          "apiLevel": 2,
+          "url": "https://github.com/sikiapp/siki-site-eddi/releases/download/v1.1.0/eddi-1.1.0.siki-site.zip",
+          "sha256": "c43027224eb792ffe7628dc7ede42492acf00b4ce7333206f57bd3d7816cc8fc",
+          "published": "2026-12-20"
         }
       ]
     },
@@ -219,6 +259,14 @@
           "url": "https://github.com/sikiapp/siki-site-kenmo_org/releases/download/v1.0.0/kenmo_org-1.0.0.siki-site.zip",
           "sha256": "b87d855b1818626421239eea1a3e719e12fead4a0e4ee4ce8f8fe623409e2224",
           "published": "2026-12-17"
+        },
+        {
+          "version": "1.1.0",
+          "apiVersion": 1,
+          "apiLevel": 2,
+          "url": "https://github.com/sikiapp/siki-site-kenmo_org/releases/download/v1.1.0/kenmo_org-1.1.0.siki-site.zip",
+          "sha256": "758420b60d0ba4fff01132c315d761ccb2ba2ccbf118e923c7b3c7e7a64c7d09",
+          "published": "2026-12-20"
         }
       ]
     },
@@ -242,6 +290,14 @@
           "url": "https://github.com/sikiapp/siki-site-punipuni/releases/download/v1.0.0/punipuni-1.0.0.siki-site.zip",
           "sha256": "d82d0a88518eb281bcf74d5ff66eeb1c0012b1ca485bba4e7abe8fc0746a272a",
           "published": "2026-12-17"
+        },
+        {
+          "version": "1.1.0",
+          "apiVersion": 1,
+          "apiLevel": 2,
+          "url": "https://github.com/sikiapp/siki-site-punipuni/releases/download/v1.1.0/punipuni-1.1.0.siki-site.zip",
+          "sha256": "09370d114170f91d4b7a00a9724e893fb7d62ca4a86da0298bb8b0247678afb6",
+          "published": "2026-12-20"
         }
       ]
     },
@@ -267,6 +323,14 @@
           "url": "https://github.com/sikiapp/siki-site-animanch/releases/download/v1.0.1/animanch-1.0.1.siki-site.zip",
           "sha256": "2650ab9d54f2a4dee4bb30106b176cb70f32618ec9fe5bf47420da4c2b44dc19",
           "published": "2026-12-15"
+        },
+        {
+          "version": "1.1.0",
+          "apiVersion": 1,
+          "apiLevel": 2,
+          "url": "https://github.com/sikiapp/siki-site-animanch/releases/download/v1.1.0/animanch-1.1.0.siki-site.zip",
+          "sha256": "91c0abfb9ae275c1abc3332de90fa21ad9bca1bb81dada08b1c7661792d35365",
+          "published": "2026-12-20"
         }
       ]
     },
@@ -286,6 +350,14 @@
           "url": "https://github.com/sikiapp/siki-site-25ch/releases/download/v1.0.0/25ch-1.0.0.siki-site.zip",
           "sha256": "c9fb71a67061c9a54cb7c1b7771a25996b0e367ac4856af03c518bf9780cd744",
           "published": "2026-12-12"
+        },
+        {
+          "version": "1.1.0",
+          "apiVersion": 1,
+          "apiLevel": 2,
+          "url": "https://github.com/sikiapp/siki-site-25ch/releases/download/v1.1.0/25ch-1.1.0.siki-site.zip",
+          "sha256": "e115fe0dcbe7b5e70d92a42a380ba637a77539e407dcc6fea95a1197cefc84bf",
+          "published": "2026-12-20"
         }
       ]
     },
@@ -325,6 +397,14 @@
           "url": "https://github.com/sikiapp/siki-site-talk/releases/download/v1.0.0/talk-1.0.0.siki-site.zip",
           "sha256": "f873a3dc6af3061be92a5f066d51daa3bef9c426e7cf1cbbc139c06015e8b082",
           "published": "2026-12-12"
+        },
+        {
+          "version": "1.1.0",
+          "apiVersion": 1,
+          "apiLevel": 2,
+          "url": "https://github.com/sikiapp/siki-site-talk/releases/download/v1.1.0/talk-1.1.0.siki-site.zip",
+          "sha256": "abbf15ddc682253f54accba4f96c36fe558071aa6242dcd17e4ea86b4d9ebae3",
+          "published": "2026-12-20"
         }
       ]
     },
@@ -402,6 +482,14 @@
           "url": "https://github.com/sikiapp/siki-site-4chan/releases/download/v1.0.0/4chan-1.0.0.siki-site.zip",
           "sha256": "c7a3b753433d5c13b75a0cb423afbcb7c11cadac1e617c8871ce0f776e9aa91b",
           "published": "2026-12-12"
+        },
+        {
+          "version": "1.1.0",
+          "apiVersion": 1,
+          "apiLevel": 2,
+          "url": "https://github.com/sikiapp/siki-site-4chan/releases/download/v1.1.0/4chan-1.1.0.siki-site.zip",
+          "sha256": "1eda718d50a49b2532a17be39c41b590cf9fff7dcd5c11216b76697930333a04",
+          "published": "2026-12-20"
         }
       ]
     },
@@ -483,6 +571,14 @@
           "url": "https://github.com/sikiapp/siki-site-occhannel/releases/download/v1.0.0/occhannel-1.0.0.siki-site.zip",
           "sha256": "12b0bbf5c01eced0fbd0194b3d18007f2f724a4f1737272bc46ed361e8a7ac4c",
           "published": "2026-12-12"
+        },
+        {
+          "version": "1.1.0",
+          "apiVersion": 1,
+          "apiLevel": 2,
+          "url": "https://github.com/sikiapp/siki-site-occhannel/releases/download/v1.1.0/occhannel-1.1.0.siki-site.zip",
+          "sha256": "e16f172dc425571f2b567338c03257033995f2e80cf2ffaeb38a8e41ec93d161",
+          "published": "2026-12-20"
         }
       ]
     },
@@ -528,6 +624,14 @@
           "url": "https://github.com/sikiapp/siki-site-pinkdarker/releases/download/v1.0.0/pinkdarker-1.0.0.siki-site.zip",
           "sha256": "0f5d11578c7c85653af7e714654e5d25435ed7ced1be550942fcce9f3ace495c",
           "published": "2026-12-12"
+        },
+        {
+          "version": "1.1.0",
+          "apiVersion": 1,
+          "apiLevel": 2,
+          "url": "https://github.com/sikiapp/siki-site-pinkdarker/releases/download/v1.1.0/pinkdarker-1.1.0.siki-site.zip",
+          "sha256": "dc250e74d6578fe47a6e13a00ad580053630a2ae87707e7d66107bc49a348d74",
+          "published": "2026-12-20"
         }
       ]
     },
@@ -598,6 +702,14 @@
           "url": "https://github.com/sikiapp/siki-site-meiwasuisan/releases/download/v1.0.1/meiwasuisan-1.0.1.siki-site.zip",
           "sha256": "a6f36855fed7bbfca5bf591db50baf05cd442e380edb6a90ad2045e6e5bc3953",
           "published": "2026-12-15"
+        },
+        {
+          "version": "1.1.0",
+          "apiVersion": 1,
+          "apiLevel": 2,
+          "url": "https://github.com/sikiapp/siki-site-meiwasuisan/releases/download/v1.1.0/meiwasuisan-1.1.0.siki-site.zip",
+          "sha256": "a7b973f9aa0c8e4c6bfff54989b01cfee5617ad47b335f6d71b0dca1e8a3c8e1",
+          "published": "2026-12-20"
         }
       ]
     },
@@ -620,6 +732,14 @@
           "url": "https://github.com/sikiapp/siki-site-2ch2/releases/download/v1.0.0/2ch2-1.0.0.siki-site.zip",
           "sha256": "d3bc7810eb64e390ee8e2e66c0a756e1bee95eb4ca22fcc1c19dae59c943ec64",
           "published": "2026-12-18"
+        },
+        {
+          "version": "1.1.0",
+          "apiVersion": 1,
+          "apiLevel": 2,
+          "url": "https://github.com/sikiapp/siki-site-2ch2/releases/download/v1.1.0/2ch2-1.1.0.siki-site.zip",
+          "sha256": "dda9bfbd178e4d52e4924f4e023a014ed273f60c43276352ac55a01a70e465f8",
+          "published": "2026-12-20"
         }
       ]
     }
