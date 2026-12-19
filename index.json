@@ -358,6 +358,14 @@
           "url": "https://github.com/sikiapp/siki-site-25ch/releases/download/v1.1.0/25ch-1.1.0.siki-site.zip",
           "sha256": "e115fe0dcbe7b5e70d92a42a380ba637a77539e407dcc6fea95a1197cefc84bf",
           "published": "2026-12-20"
+        },
+        {
+          "version": "1.1.1",
+          "apiVersion": 1,
+          "apiLevel": 2,
+          "url": "https://github.com/sikiapp/siki-site-25ch/releases/download/v1.1.1/25ch-1.1.1.siki-site.zip",
+          "sha256": "4c85dc5f961d27b8bfdd65a5152af70cadbf5ad34db5cd2556738f4ce351b7d8",
+          "published": "2026-12-20"
         }
       ]
     },
