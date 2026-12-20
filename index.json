@@ -391,13 +391,17 @@
     {
       "id": "talk",
       "title": "Talk",
-      "description": "Talk（talk.jp）の掲示板を閲覧する",
+      "description": "Talk（talk.jp）の掲示板を閲覧・書き込みする",
       "domains": [
         "talk.jp",
         "classic.talk-platform.com"
       ],
       "repository": "https://github.com/sikiapp/siki-site-talk",
       "author": "romtenma",
+      "post": [
+        "reply",
+        "createThread"
+      ],
       "versions": [
         {
           "version": "1.0.0",
@@ -412,6 +416,14 @@
           "apiLevel": 2,
           "url": "https://github.com/sikiapp/siki-site-talk/releases/download/v1.1.0/talk-1.1.0.siki-site.zip",
           "sha256": "abbf15ddc682253f54accba4f96c36fe558071aa6242dcd17e4ea86b4d9ebae3",
+          "published": "2026-12-20"
+        },
+        {
+          "version": "1.2.0",
+          "apiVersion": 1,
+          "apiLevel": 3,
+          "url": "https://github.com/sikiapp/siki-site-talk/releases/download/v1.2.0/talk-1.2.0.siki-site.zip",
+          "sha256": "e2605541ddf702c245d31bc08cc1f5acba0d5bd69ef041993d90586228a5c7fe",
           "published": "2026-12-20"
         }
       ]
