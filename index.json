@@ -306,6 +306,14 @@
           "url": "https://github.com/sikiapp/siki-site-punipuni/releases/download/v1.1.0/punipuni-1.1.0.siki-site.zip",
           "sha256": "09370d114170f91d4b7a00a9724e893fb7d62ca4a86da0298bb8b0247678afb6",
           "published": "2026-12-20"
+        },
+        {
+          "version": "1.1.1",
+          "apiVersion": 1,
+          "apiLevel": 2,
+          "url": "https://github.com/sikiapp/siki-site-punipuni/releases/download/v1.1.1/punipuni-1.1.1.siki-site.zip",
+          "sha256": "34263fb1ef46a5f5efe507c012306365a4a4bf54c7daf7e9432d51fd3c631d53",
+          "published": "2026-12-26"
         }
       ]
     },
